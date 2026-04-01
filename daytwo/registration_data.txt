@@ -1,0 +1,10 @@
+First Name: Elyas
+Last Name: Abdullah
+Address: 77  new minia
+Country: canada
+Gender: male
+
+Skills: php, javascript
+Username: elyas
+Password: Elyas
+Department: hr
